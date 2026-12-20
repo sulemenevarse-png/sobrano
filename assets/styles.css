@@ -181,9 +181,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .cs__img .b2, .ws-site__img .b2 { position: absolute; left: 48%; bottom: 0; width: 38%; height: 56%; background: repeating-linear-gradient(90deg, #8d8a83 0 7px, #a5a29b 7px 8px); }
 .cs__img .b2::after, .ws-site__img .b2::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent 0 9px, rgba(0,0,0,.08) 9px 10px); }
 .cs__img .sun, .ws-site__img .sun { position: absolute; right: 10%; top: 11%; width: 22px; height: 22px; border-radius: 50%; background: #F1EFE9; }
-.cs__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 12px 16px; }
-.cs__stats div { border-top: 1px solid #ddd; padding-top: 6px; color: #888; }
-.cs__stats b { display: block; font-size: 12px; color: #222; font-weight: 800; letter-spacing: -.02em; }
+.cs__img { height: 196px; }
 
 .phone { position: absolute; right: 24px; top: 150px; width: 150px; height: 290px; background: #1E1E1E; border-radius: 30px; padding: 7px; box-shadow: 0 30px 50px -18px rgba(27,27,27,.5), inset 0 0 0 1.5px #3a3a3a; }
 .phone__scr { height: 100%; border-radius: 24px; background: #EFEDE7; overflow: hidden; position: relative; font-size: 7.5px; line-height: 1.45; }
